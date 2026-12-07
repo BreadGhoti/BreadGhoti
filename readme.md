@@ -1,6 +1,8 @@
 <div align="center">
 
-# What's crackalackin'? I'm BreadGhoti! 🍞🐟
+<h1>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=2500&pause=1200&color=7C3AED&center=true&vCenter=true&width=620&height=70&lines=What's+crackalackin%3F;I'm+BreadGhoti!+%F0%9F%8D%9E%F0%9F%90%9F" alt="What's crackalackin'? I'm BreadGhoti!">
+</h1>
 
 ### Developer building things with JavaScript, Python, and the web
 
