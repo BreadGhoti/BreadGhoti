@@ -1,7 +1,6 @@
 <div align="center">
 
-[![BANNER](https://readme-typing-svg.demolab.com?font=Coral+Pixels&weight=700&letterSpacing=Normal&pause=1000&color=000000&center=true&vCenter=true&width=700&lines=~%F0%9F%8D%9E%F0%9F%90%9F+What's+crackalackin'!+I'm+BreadGhoti!+%F0%9F%90%9F%F0%9F%8D%9E~)](https://git.io/typing-svg)
-### Developer building things with JavaScript, Python, and the web
+[![BANNER](https://readme-typing-svg.demolab.com?font=Coral+Pixels&size=60&letterSpacing=Normal&pause=1000&color=000000&center=true&vCenter=true&width=700&lines=~%F0%9F%8D%9E%F0%9F%90%9F+What's+crackalackin'!+I'm+BreadGhoti!+%F0%9F%90%9F%F0%9F%8D%9E~)](https://git.io/typing-svg)
 
 <br>
 
