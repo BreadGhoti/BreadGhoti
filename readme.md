@@ -9,5 +9,5 @@ I'm a devloper, I mostly use  JS, Py, HTML/CSS, and rarely C#<br>
 
 
 <p align="center">
-<img src="https://github.com/BreadGhoti/silly/blob/main/i%20suck%20at%20coding%20lol%20(2).svg" alt="i-suck" title="i-really-do" width="100"/>
+<img src="https://github.com/BreadGhoti/silly/blob/main/i%20suck%20at%20coding%20lol%20(2).svg" alt="i-suck" title="i%20really%20do" width="100"/>
 </p>
