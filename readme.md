@@ -14,11 +14,10 @@
 <img src="https://img.shields.io/badge/CSS3-111827?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3">
 <img src="https://img.shields.io/badge/C%23-111827?style=for-the-badge&logo=csharp&logoColor=9B4F96" alt="C sharp">
 
-<br>
+<br><br>
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=BreadGhoti&theme=hacker&border_radius=25&timezone=CST&card_width=501)](https://git.io/streak-stats)
 
-<br><br>
 
 <img src="https://github.com/BreadGhoti/silly/blob/main/i%20suck%20at%20coding%20lol.svg" alt="I suck at coding lol" width="140">
 
