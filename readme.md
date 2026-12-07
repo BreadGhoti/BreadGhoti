@@ -18,7 +18,7 @@
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=BreadGhoti&theme=hacker&border_radius=25&timezone=CST&card_width=501)](https://git.io/streak-stats)
 
-<br>
+<br><br>
 
 <img src="https://github.com/BreadGhoti/silly/blob/main/i%20suck%20at%20coding%20lol.svg" alt="I suck at coding lol" width="140">
 
